@@ -2,7 +2,7 @@
 
 Bu proje, kullanıcılara izledikleri filmlere benzer içerikler sunan tam yığın (full-stack) bir web uygulamasıdır. İçerik tabanlı filtreleme (TF-IDF) algoritması yerel bir CSV veri seti üzerinde çalışırken, filmlerin görsel materyalleri (afişler vb.) dinamik olarak TMDB API üzerinden çekilmektedir.
 
-## 🚀 Proje Hakkında
+##  Proje Hakkında
 Uygulama, hız ve performans optimizasyonu amacıyla ana film verilerini yerel bir `.csv` dosyasından okur. Scikit-learn kullanılarak hesaplanan benzerlik skorlarına göre listelenen filmlerin afiş ve medya dosyaları eşzamanlı olarak TMDB API aracılığıyla arayüze aktarılır.
 
 ## 🛠️ Seçilen Teknolojiler ve Geliştirme Ortamı
@@ -17,7 +17,7 @@ Proje geliştirilirken aşağıdaki teknoloji yığını (stack) tercih edilmiş
   * Medya/Görsel Verisi: TMDB (The Movie Database) API.
 * **Geliştirme Araçları:** Visual Studio Code, Git & GitHub.
 
-## 📦 Kurulum ve Çalıştırma Rehberi
+##  Kurulum ve Çalıştırma Rehberi
 
 Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyin:
 
